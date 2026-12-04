@@ -1,0 +1,761 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ETA-AUTOMAÇÃO — Apps, Programas e Automação</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f9d33a23fc47d8a0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-dark': '#0B1120',
+        'on-brand-dark': '#FFFFFF',
+        'accent-gold': '#FFC700',
+        'light-primary': '#003D9B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0052CC',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#7B2600',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DFE2F3',
+        'light-on-surface-variant': '#434654',
+        'light-outline': '#737685',
+        'light-outline-variant': '#C3C6D6',
+        'light-inverse-surface': '#1E2229',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#B2C5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-brand-dark">
+            <img src="Logo ETA Automação em Órbita.png" alt="Logo ETA-AUTOMAÇÃO" class="h-7 w-auto object-contain" data-stitch-original-src="a8992ca63d9c5f41===../../uploads/logo-eta-automa-o-em-rbita-8eaa03.png">
+          </span>
+          <span class="font-headline text-title-md text-light-on-surface tracking-tight" data-design-text-token="title-md">ETA-AUTOMAÇÃO</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#portfolio" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Portfólio</a>
+          <a href="#sobre" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sobre</a>
+          <a href="#contato" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contato</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#portfolio" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Baixar apps</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu de navegação" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HOME / HERO SECTION -->
+      <section id="home" class="py-12 md:py-section border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Release Ticker -->
+            <div class="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">new_releases</span>
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">ETA Sync v2.4.1 disponível para Windows e Linux</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                Apps, programas e automações feitos para rodar sem atrito.
+              </h1>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Central oficial da ETA-AUTOMAÇÃO. Explore utilitários desktop, conectores fiscais, aplicativos móveis e scripts prontos para download direto com notas de versão transparentes.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#portfolio" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">apps</span>
+                <span data-design-text-token="label-lg">Explorar portfólio</span>
+              </a>
+              <a href="#contato" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-primary">
+                <span data-design-text-token="label-lg">Solicitar projeto sob medida</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Brand Orbital Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-md bg-brand-dark text-on-brand-dark p-gutter-xl border border-light-outline-variant flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-center py-gutter-lg bg-light-inverse-surface rounded">
+                <img src="Logo ETA Automação em Órbita.png" alt="ETA-AUTOMAÇÃO Emblema Oficial" class="h-36 w-auto object-contain" data-stitch-original-src="a8992ca63d9c5f41===../../uploads/logo-eta-automa-o-em-rbita-8eaa03.png">
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-on-surface-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-accent-gold tabular-nums" data-design-text-token="headline-md">04</span>
+                  <span class="font-label text-label-sm text-light-inverse-on-surface" data-design-text-token="label-sm">Programas ativos</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-on-brand-dark tabular-nums" data-design-text-token="headline-md">12.4k</span>
+                  <span class="font-label text-label-sm text-light-inverse-on-surface" data-design-text-token="label-sm">Downloads totais</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-on-brand-dark tabular-nums" data-design-text-token="headline-md">v2.4</span>
+                  <span class="font-label text-label-sm text-light-inverse-on-surface" data-design-text-token="label-sm">Build mais recente</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTFÓLIO SECTION -->
+      <section id="portfolio" class="py-12 md:py-section border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Portfólio de Softwares
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Selecione uma categoria para filtrar ou clique em Baixar para obter o instalador e verificar as notas de versão.
+              </p>
+            </div>
+
+            <!-- Search Field -->
+            <div class="w-full md:w-72">
+              <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex flex-col gap-gutter-xs">
+                <span class="sr-only font-label text-label-sm" data-design-text-token="label-sm">Buscar projeto</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="project-search" type="search" placeholder="Buscar app ou programa..." class="w-full pl-10 pr-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Category Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar projetos por categoria">
+            <button type="button" data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Todos (4)</span>
+            </button>
+            <button type="button" data-filter="desktop" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Apps Desktop</span>
+            </button>
+            <button type="button" data-filter="automation" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Automações</span>
+            </button>
+            <button type="button" data-filter="mobile" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Mobile</span>
+            </button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Project 1
+            <article data-category="desktop" data-title="eta sync desktop sincronizador planilhas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCorxKXHbmmSZQ3-X_9uihKakorxChmX8PmQ-_RC0F9tuqFQLMNjvADfPndCU8wVOgZW_ONtFoNnxIcNsMrpwU4j8Pcd26kXCIu7FW5Ok4rXBDqmSWD_Fpgem1M4EswMy2EfwQiTcC6a-mHmz0XPM-o8O0ihVDQzmFaMq9DueZ4GlABQ0rYpEN8ntMWpP4EUXTSL3cdg39YYYagI_qjajB00TXdLz-BzBk3A31-TiSUn90cAWdwHz5bxPs" alt="Interface do ETA Sync Desktop" class="w-full h-48 object-cover" data-stitch-original-src="da55e384306b6fd9===../../images/app_sync_desktop.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ETA Sync Desktop</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v2.4.1 · 24.6 MB · Win / Linux</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Apps Desktop</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sincronizador automático de planilhas, backups e pastas de rede com agendamento visual e logs locais.
+                </p>
+                <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v2.4.1</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Adicionado suporte a filas paralelas, redução de 35% no uso de RAM e verificação automática de hash SHA-256.</p>
+                </details>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" onclick="triggerDownload(&#39;ETA Sync Desktop&#39;, &#39;v2.4.1&#39;, &#39;ETA-Sync-Setup-2.4.1.exe&#39;, &#39;24.6 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-lg">Baixar v2.4.1</span>
+                </button>
+                <button type="button" onclick="openProjectModal(&#39;sync&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Ver detalhes</span>
+                </button>
+              </footer>
+            </article> -->
+
+            <!-- Project 2
+            <article data-category="automation" data-title="fiscalbot nfe conector erp automacao" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8SlS1xzJ1hqIW5lzpDcCjUHStUBb7OfGgYFQSpP6Q2uNVQ-iKXs3dN9KRzsIpmtvseYbWylCBXEnxXKSmik4lo7ESD6honigYx4KUgycZBKEr7UMeoBQe590MYUApDRqut12EqG92mK3Vq0XXQNrLeDjDYOvmX4Wmr_WfT6Kj2YJkx-Fvuj2ZioMGjQ5sxWGl1o0Ve6V2M4-Oekmd1C3fGFpAzV2mDmDdQuUP3vB6aei4Iq83vx0" alt="Interface do FiscalBot NFe" class="w-full h-48 object-cover" data-stitch-original-src="42ed0050d3eaa4ad===../../images/app_nfe_fiscal.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">FiscalBot NFe</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.9.0 · 14.2 MB · Windows / CLI</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Automações</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Robô de captura, validação e organização de XMLs fiscais com exportação direta para ERP e CSV.
+                </p>
+                <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v1.9.0</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Novo parser de lote em Python compilado, alerta de divergência de CFOP e modo silencioso em segundo plano.</p>
+                </details>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" onclick="triggerDownload(&#39;FiscalBot NFe&#39;, &#39;v1.9.0&#39;, &#39;FiscalBot-NFe-1.9.0.zip&#39;, &#39;14.2 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-lg">Baixar v1.9.0</span>
+                </button>
+                <button type="button" onclick="openProjectModal(&#39;fiscal&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Ver detalhes</span>
+                </button>
+              </footer>
+            </article> -->
+
+                                    <!-- Project 1 celular PRINT NOTE-->
+                                <article data-category="mobile" data-title="PRINT NOTE reciclagem ferro velho impressora termica android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                                <div class="flex flex-col gap-gutter-md">
+                                    <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
+                                    <img src="print_note fundo card site.jpeg" alt="Interface do Print Note" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
+                                    </div>
+                                    <header class="flex items-start justify-between gap-gutter-sm">
+                                    <div class="flex flex-col gap-gutter-xs">
+                                        <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Print Note</h3>
+                                        <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.8 · Android 7.0+ · Google Play</p>
+                                    </div>
+                                    <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
+                                    </header>
+                                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                                    Aplicativo para depósitos de reciclagem, ferros-velhos e compra e venda de materiais com cálculo automático e impressão térmica Bluetooth.
+                                    </p>
+                                    <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
+                                    <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.8</summary>
+                                    <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">
+                                        Atualizado em 29 de nov. de 2026 · Oferecido por Elias Machado · Cadastro de materiais e preços, histórico diário e emissão de recibos térmicos na hora.
+                                    </p>
+                                    </details>
+                                </div>
+                                <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                                    <a href="https://play.google.com/store/apps/details?id=com.abadom.printnoteapp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                                    <span data-design-text-token="label-lg">Baixar na Google Play</span>
+                                    </a>
+                                    <button type="button" onclick="openProjectModal(&#39;campo&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                                    <span data-design-text-token="label-lg">Ver detalhes</span>
+                                    </button>
+                                </footer>
+                                </article>
+
+
+
+
+                            <!-- Project 2 celular ContaEmDia -->
+                    <article data-category="mobile" data-title="ContaEmDia contas a pagar financas vencimentos android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                    <div class="flex flex-col gap-gutter-md">
+                        <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
+                        <img src="ContaEmDia_ Sem Juros.png" alt="Interface do ContaEmDia" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
+                        </div>
+                        <header class="flex items-start justify-between gap-gutter-sm">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ContaEmDia</h3>
+                            <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.2 · 6 MB · Android 7.0+ · Google Play</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
+                        </header>
+                        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                        Organizador financeiro simples e rápido para controlar contas, boletos e despesas mensais, com alertas de vencimento para evitar juros e multas.
+                        </p>
+                        <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
+                        <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.2</summary>
+                        <div class="font-body text-body-md text-light-on-surface-variant mt-2 flex flex-col gap-1.5" data-design-text-token="body-md">
+                            <p><strong>Atualizado em:</strong> 27 de nov. de 2026 · <strong>Oferecido por:</strong> Elias Machado · <strong>Classificação:</strong> Livre</p>
+                            <p>Resumo mensal (pago, pendente e atrasado), alertas de vencimento, filtros inteligentes (Pix, boleto, cartão, dinheiro e status), relatórios de 3, 6 e 12 meses e exportação em CSV direto no celular, sem vincular conta bancária.</p>
+                        </div>
+                        </details>
+                    </div>
+                    <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                        <a href="https://play.google.com/store/apps/details?id=com.contaspagar.app&hl=en-US&ah=B5v8nQjKm4aOeZtXuVBpFcnQZWw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                        <span data-design-text-token="label-lg">Baixar na Google Play</span>
+                        </a>
+                        <button type="button" onclick="openProjectModal(&#39;contasAPagar&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                            <span data-design-text-token="label-lg">Ver detalhes</span>
+                        </button>
+                    </footer>
+                    </article>
+
+
+            <!-- Project 4
+            <article data-category="automation" data-title="pulsewatch monitor telemetria cli desktop" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
+                  <img src="IMAGEM DE FUNDO" alt="Interface do PulseWatch Monitor" class="w-full h-48 object-cover" data-stitch-original-src="bc64340d7f8c85ac===../../images/app_cli_monitor.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">PulseWatch Monitor</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v3.1.0 · 8.4 MB · Win / macOS / Linux</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Automações</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Painel leve de monitoramento para serviços, filas de automação e webhooks com alertas via Telegram.
+                </p>
+                <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v3.1.0</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Binário único sem dependências externas e histórico de latência de 7 dias em SQLite.</p>
+                </details>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" onclick="triggerDownload(&#39;PulseWatch Monitor&#39;, &#39;v3.1.0&#39;, &#39;PulseWatch-3.1.0-win64.zip&#39;, &#39;8.4 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-lg">Baixar v3.1.0</span>
+                </button>
+                <button type="button" onclick="openProjectModal(&#39;pulse&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Ver detalhes</span>
+                </button>
+              </footer>
+            </article> -->
+
+          </div>
+
+          <!-- Empty State for Search/Filter -->
+          <div id="empty-state" class="hidden p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-center flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-light-outline" aria-hidden="true">search_off</span>
+            <p class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nenhum programa encontrado</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tente limpar a busca ou selecionar a categoria Todos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE & STACK SECTION -->
+      <section id="sobre" class="py-12 md:py-section border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Engenharia prática para quem precisa de software confiável.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              A ETA-AUTOMAÇÃO nasce da necessidade real de eliminar tarefas manuais repetitivas. Cada programa publicado aqui é testado em produção, distribuído em pacotes leves e acompanhado de documentação clara.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Desktop &amp; Utilitários</h3>
+                <p class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Python · Electron · C# · Tauri</p>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Instaladores nativos para Windows e Linux com foco em baixo consumo de memória e execução local.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Automações &amp; APIs</h3>
+                <p class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">FastAPI · Playwright · SQLite · Docker</p>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Conectores fiscais, robôs de coleta e rotinas agendadas com logs auditáveis e alertas em tempo real.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO SECTION -->
+      <section id="contato" class="py-12 md:py-section bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Contato Direto
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Precisa de suporte em algum programa, quer sugerir uma melhoria ou encomendar uma automação exclusiva?
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <a href="mailto:contato@eta-automacao.com.br" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">mail</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">E-mail Comercial e Suporte</h3>
+                </header>
+                <p class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">contato@eta-automacao.com.br</p>
+              </a>
+
+              <a href="#portfolio" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">code</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Repositório e Releases</h3>
+                </header>
+                <p class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">github.com/eta-automacao</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" class="flex flex-col gap-gutter-md p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Seu nome</span>
+                  <input id="contact-name" type="text" required placeholder="Ex: Rafael Mendes" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">E-mail</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+                    <input id="contact-email" type="email" required placeholder="voce@empresa.com.br" inputmode="email" class="w-full pl-10 pr-3.5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Assunto ou software de interesse</span>
+                <input id="contact-subject" type="text" required placeholder="Ex: Dúvida sobre o ETA Sync Desktop" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Mensagem</span>
+                <textarea id="contact-message" rows="4" required placeholder="Descreva sua necessidade, sistema operacional ou dúvida..." class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                <span id="contact-feedback" class="font-label text-label-sm text-light-primary hidden" data-design-text-token="label-sm">Mensagem enviada! Retornaremos em breve.</span>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container ml-auto">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Enviar mensagem</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-on-brand-dark py-gutter-xl border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4zSD9I-Z0RSNlenKOfNk3esiQ25DapAzRHR98AJRCXdMj9LqNtzVRjDi3WvWr6DxGjDa3NwCH7GE20uLIS7vPHnhmHdyVDDCgLVCTSOAWlogdQR-epE5VQx8BjQqxChbQlWZi6Y-vz8Pn_Z_mKrfmn8Qd7tovcQMowVvAYHgyEDeaCaki-q5CxgONl12FbZE0rXhlxVS6n-GVWIhjj1nj2mA472VT3YwSou0SrI4Mrzc4j2exa70jsOQ" alt="Logo ETA-AUTOMAÇÃO" class="h-8 w-auto object-contain" data-stitch-original-src="a8992ca63d9c5f41===../../uploads/logo-eta-automa-o-em-rbita-8eaa03.png">
+          <span class="font-mono text-mono-md text-light-inverse-on-surface" data-design-text-token="mono-md">© 2026 ETA-AUTOMAÇÃO · Tudo em index.html</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-sm text-light-inverse-on-surface hover:text-accent-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Home</a>
+          <a href="#portfolio" class="font-label text-label-sm text-light-inverse-on-surface hover:text-accent-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Portfólio</a>
+          <a href="#sobre" class="font-label text-label-sm text-light-inverse-on-surface hover:text-accent-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Sobre</a>
+          <a href="#contato" class="font-label text-label-sm text-light-inverse-on-surface hover:text-accent-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Contato</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Project Detail Modal (modal-standard) -->
+  <dialog id="project-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-title" aria-describedby="modal-meta modal-body" class="w-full max-w-xl rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 backdrop:bg-brand-dark/60">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-light-outline-variant">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 id="modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Detalhes do Programa</h2>
+        <p id="modal-meta" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v2.4.1</p>
+      </div>
+      <button id="modal-close-btn" type="button" aria-label="Fechar janela" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div id="modal-body" class="p-gutter-lg flex flex-col gap-gutter-md">
+      <p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+      <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Requisitos e pacote</span>
+        <span id="modal-req" class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md"></span>
+      </div>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant">
+      <button id="modal-cancel-btn" type="button" class="px-4 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container">
+        <span data-design-text-token="label-lg">Fechar</span>
+      </button>
+      <!-- <button id="modal-download-btn" type="button" class="inline-flex items-center gap-gutter-sm px-5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+        <span data-design-text-token="label-lg">Baixar instalador</span>
+      </button> -->
+    </footer>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer (modal-drawer) -->
+  <dialog id="mobile-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="drawer-title" class="w-72 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg backdrop:bg-brand-dark/60">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+      <h2 id="drawer-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Navegação</h2>
+      <button id="drawer-close-btn" type="button" aria-label="Fechar menu" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="pt-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#home" onclick="closeDrawer()" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Home</a>
+      <a href="#portfolio" onclick="closeDrawer()" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Portfólio</a>
+      <a href="#sobre" onclick="closeDrawer()" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Sobre</a>
+      <a href="#contato" onclick="closeDrawer()" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Contato</a>
+    </nav>
+  </dialog>
+
+  <!-- Download Toast -->
+  <div id="download-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-40 max-w-sm p-gutter-md rounded-md bg-brand-dark text-on-brand-dark border border-light-outline-variant items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-accent-gold text-title-lg" aria-hidden="true">downloading</span>
+    <div class="flex flex-col">
+      <span id="toast-title" class="font-label text-label-lg text-on-brand-dark" data-design-text-token="label-lg">Download iniciado</span>
+      <span id="toast-subtitle" class="font-mono text-mono-md text-light-inverse-on-surface" data-design-text-token="mono-md"></span>
+    </div>
+  </div>
+
+  <script>
+    const PROJECT_DATA = {
+    //   sync: {
+    //     title: 'ETA Sync Desktop',
+    //     meta: 'v2.4.1 · 24.6 MB · ETA-Sync-Setup-2.4.1.exe',
+    //     desc: 'Sincronizador automático de planilhas, backups e pastas de rede com agendamento visual, detecção de conflitos e logs locais auditáveis.',
+    //     req: 'Windows 10/11 (64-bit) ou Ubuntu 22.04+ · 120 MB livres em disco · SHA-256 verificado',
+    //     file: 'ETA-Sync-Setup-2.4.1.exe',
+    //     version: 'v2.4.1',
+    //     size: '24.6 MB'
+    //   },
+      contasAPagar: {
+        title: 'Conta A Pagar',
+        meta: 'v1.2 · 6 MB · Android 7.0+ · Google Play',
+        desc: 'Organizador financeiro simples, rápido e direto para gerenciar contas, boletos e despesas mensais com alertas de vencimento, filtros inteligentes, relatórios de 3, 6 e 12 meses e exportação CSV.',
+        req: 'Android 7.0 ou superior · 6 MB · Atualizado em 27 de nov. de 2026 · Oferecido por ELIAS MACHADO · Classificação Livre · Sem vincular conta bancária',
+        file: 'https://play.google.com/store/apps/details?id=com.contaspagar.app&hl=en-US&ah=B5v8nQjKm4aOeZtXuVBpFcnQZWw',
+        version: 'v1.2',
+        size: '6 MB'
+      },
+    campo: {
+        title: 'PRINT NOTE',
+        meta: 'v1.8 · Android 7.0+ · Google Play',
+        desc: 'Aplicativo para depósitos de reciclagem, ferros-velhos e compra e venda de materiais com cálculo automático de pesagem e impressão térmica Bluetooth.',
+        req: 'Android 7.0 ou superior · Atualizado em 29 de nov. de 2026 · Oferecido por Elias Machado',
+        file: 'https://play.google.com/store/apps/details?id=com.abadom.printnoteapp',
+        version: 'v1.8',
+        size: 'Google Play'
+      },
+    //   pulse: {
+    //     title: 'PulseWatch Monitor',
+    //     meta: 'v3.1.0 · 8.4 MB · PulseWatch-3.1.0-win64.zip',
+    //     desc: 'Painel leve de telemetria para monitorar serviços locais, filas de automação e webhooks com alertas instantâneos via Telegram.',
+    //     req: 'Windows, macOS ou Linux · Binário único · Banco local SQLite incluso',
+    //     file: 'PulseWatch-3.1.0-win64.zip',
+    //     version: 'v3.1.0',
+    //     size: '8.4 MB'
+    //   }
+    };
+
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.project-card');
+    const searchInput = document.getElementById('project-search');
+    const emptyState = document.getElementById('empty-state');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const cat = card.getAttribute('data-category');
+        const title = card.getAttribute('data-title') || '';
+        const matchesCat = activeFilter === 'all' || cat === activeFilter;
+        const matchesQuery = !query || title.includes(query);
+        const show = matchesCat && matchesQuery;
+        card.classList.toggle('hidden', !show);
+        if (show) visibleCount++;
+      });
+
+      emptyState.classList.toggle('hidden', visibleCount > 0);
+      emptyState.classList.toggle('flex', visibleCount === 0);
+    }
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeFilter = chip.getAttribute('data-filter');
+        chips.forEach((c) => {
+          const isSelected = c === chip;
+          c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          c.classList.toggle('bg-light-primary', isSelected);
+          c.classList.toggle('text-light-on-primary', isSelected);
+          c.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+          c.classList.toggle('text-light-on-surface-variant', !isSelected);
+          c.classList.toggle('border', !isSelected);
+          c.classList.toggle('border-light-outline-variant', !isSelected);
+        });
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+
+    const projectModal = document.getElementById('project-modal');
+    let activeModalProject = null;
+
+    function openProjectModal(key) {
+      const data = PROJECT_DATA[key];
+      if (!data) return;
+      activeModalProject = data;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-meta').textContent = data.meta;
+      document.getElementById('modal-desc').textContent = data.desc;
+      document.getElementById('modal-req').textContent = data.req;
+      projectModal.showModal();
+    }
+
+    document.getElementById('modal-close-btn').addEventListener('click', () => projectModal.close());
+    document.getElementById('modal-cancel-btn').addEventListener('click', () => projectModal.close());
+    document.getElementById('modal-download-btn').addEventListener('click', () => {
+      if (activeModalProject) {
+        triggerDownload(activeModalProject.title, activeModalProject.version, activeModalProject.file, activeModalProject.size);
+        projectModal.close();
+      }
+    });
+
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => mobileDrawer.showModal());
+    document.getElementById('drawer-close-btn').addEventListener('click', () => mobileDrawer.close());
+    function closeDrawer() {
+      mobileDrawer.close();
+    }
+
+    let toastTimer = null;
+    function triggerDownload(name, version, filename, size) {
+      const toast = document.getElementById('download-toast');
+      document.getElementById('toast-title').textContent = `Preparando ${name} (${version})`;
+      document.getElementById('toast-subtitle').textContent = `${filename} · ${size}`;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 4000);
+    }
+
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const feedback = document.getElementById('contact-feedback');
+      feedback.classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+
+
+</body></html>
