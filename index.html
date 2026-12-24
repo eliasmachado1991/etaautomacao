@@ -256,174 +256,109 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Projects Grid -->
           <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
 
-            <!-- Project 1
-            <article data-category="desktop" data-title="eta sync desktop sincronizador planilhas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <!-- Project 1 celular PRINT NOTE-->
+            <article data-category="mobile" data-title="PRINT NOTE reciclagem ferro velho impressora termica android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
               <div class="flex flex-col gap-gutter-md">
                 <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCorxKXHbmmSZQ3-X_9uihKakorxChmX8PmQ-_RC0F9tuqFQLMNjvADfPndCU8wVOgZW_ONtFoNnxIcNsMrpwU4j8Pcd26kXCIu7FW5Ok4rXBDqmSWD_Fpgem1M4EswMy2EfwQiTcC6a-mHmz0XPM-o8O0ihVDQzmFaMq9DueZ4GlABQ0rYpEN8ntMWpP4EUXTSL3cdg39YYYagI_qjajB00TXdLz-BzBk3A31-TiSUn90cAWdwHz5bxPs" alt="Interface do ETA Sync Desktop" class="w-full h-48 object-cover" data-stitch-original-src="da55e384306b6fd9===../../images/app_sync_desktop.jpg">
+                  <img src="print_note fundo card site.jpeg" alt="Interface do Print Note" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
                 </div>
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div class="flex flex-col gap-gutter-xs">
-                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ETA Sync Desktop</h3>
-                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v2.4.1 · 24.6 MB · Win / Linux</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Print Note</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.8 · Android 7.0+ · Google Play</p>
                   </div>
-                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Apps Desktop</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
                 </header>
                 <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Sincronizador automático de planilhas, backups e pastas de rede com agendamento visual e logs locais.
+                  Aplicativo para depósitos de reciclagem, ferros-velhos e compra e venda de materiais com cálculo automático e impressão térmica Bluetooth.
                 </p>
                 <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
-                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v2.4.1</summary>
-                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Adicionado suporte a filas paralelas, redução de 35% no uso de RAM e verificação automática de hash SHA-256.</p>
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.8</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">
+                    Atualizado em 29 de nov. de 2026 · Oferecido por Elias Machado · Cadastro de materiais e preços, histórico diário e emissão de recibos térmicos na hora.
+                  </p>
                 </details>
               </div>
               <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
-                <button type="button" onclick="triggerDownload(&#39;ETA Sync Desktop&#39;, &#39;v2.4.1&#39;, &#39;ETA-Sync-Setup-2.4.1.exe&#39;, &#39;24.6 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <a href="https://play.google.com/store/apps/details?id=com.abadom.printnoteapp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-                  <span data-design-text-token="label-lg">Baixar v2.4.1</span>
-                </button>
-                <button type="button" onclick="openProjectModal(&#39;sync&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Baixar na Google Play</span>
+                </a>
+                <button type="button" onclick="openProjectModal(&#39;campo&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
                   <span data-design-text-token="label-lg">Ver detalhes</span>
                 </button>
               </footer>
-            </article> -->
+            </article>
 
-            <!-- Project 2
-            <article data-category="automation" data-title="fiscalbot nfe conector erp automacao" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <!-- Project 2 celular ContaEmDia -->
+            <article data-category="mobile" data-title="ContaEmDia contas a pagar financas vencimentos android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
               <div class="flex flex-col gap-gutter-md">
                 <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8SlS1xzJ1hqIW5lzpDcCjUHStUBb7OfGgYFQSpP6Q2uNVQ-iKXs3dN9KRzsIpmtvseYbWylCBXEnxXKSmik4lo7ESD6honigYx4KUgycZBKEr7UMeoBQe590MYUApDRqut12EqG92mK3Vq0XXQNrLeDjDYOvmX4Wmr_WfT6Kj2YJkx-Fvuj2ZioMGjQ5sxWGl1o0Ve6V2M4-Oekmd1C3fGFpAzV2mDmDdQuUP3vB6aei4Iq83vx0" alt="Interface do FiscalBot NFe" class="w-full h-48 object-cover" data-stitch-original-src="42ed0050d3eaa4ad===../../images/app_nfe_fiscal.jpg">
+                  <img src="ContaEmDia_ Sem Juros.png" alt="Interface do ContaEmDia" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
                 </div>
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div class="flex flex-col gap-gutter-xs">
-                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">FiscalBot NFe</h3>
-                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.9.0 · 14.2 MB · Windows / CLI</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ContaEmDia</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.2 · 6 MB · Android 7.0+ · Google Play</p>
                   </div>
-                  <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Automações</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
                 </header>
                 <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Robô de captura, validação e organização de XMLs fiscais com exportação direta para ERP e CSV.
+                  Organizador financeiro simples e rápido para controlar contas, boletos e despesas mensais, com alertas de vencimento para evitar juros e multas.
                 </p>
                 <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
-                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v1.9.0</summary>
-                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Novo parser de lote em Python compilado, alerta de divergência de CFOP e modo silencioso em segundo plano.</p>
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.2</summary>
+                  <div class="font-body text-body-md text-light-on-surface-variant mt-2 flex flex-col gap-1.5" data-design-text-token="body-md">
+                    <p><strong>Atualizado em:</strong> 27 de nov. de 2026 · <strong>Oferecido por:</strong> Elias Machado · <strong>Classificação:</strong> Livre</p>
+                    <p>Resumo mensal (pago, pendente e atrasado), alertas de vencimento, filtros inteligentes (Pix, boleto, cartão, dinheiro e status), relatórios de 3, 6 e 12 meses e exportação em CSV direto no celular, sem vincular conta bancária.</p>
+                  </div>
                 </details>
               </div>
               <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
-                <button type="button" onclick="triggerDownload(&#39;FiscalBot NFe&#39;, &#39;v1.9.0&#39;, &#39;FiscalBot-NFe-1.9.0.zip&#39;, &#39;14.2 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <a href="https://play.google.com/store/apps/details?id=com.contaspagar.app&hl=en-US&ah=B5v8nQjKm4aOeZtXuVBpFcnQZWw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-                  <span data-design-text-token="label-lg">Baixar v1.9.0</span>
-                </button>
-                <button type="button" onclick="openProjectModal(&#39;fiscal&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Baixar na Google Play</span>
+                </a>
+                <button type="button" onclick="openProjectModal(&#39;contasAPagar&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
                   <span data-design-text-token="label-lg">Ver detalhes</span>
                 </button>
               </footer>
-            </article> -->
+            </article>
 
-                                    <!-- Project 1 celular PRINT NOTE-->
-                                <article data-category="mobile" data-title="PRINT NOTE reciclagem ferro velho impressora termica android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
-                                <div class="flex flex-col gap-gutter-md">
-                                    <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
-                                    <img src="print_note fundo card site.jpeg" alt="Interface do Print Note" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
-                                    </div>
-                                    <header class="flex items-start justify-between gap-gutter-sm">
-                                    <div class="flex flex-col gap-gutter-xs">
-                                        <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Print Note</h3>
-                                        <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.8 · Android 7.0+ · Google Play</p>
-                                    </div>
-                                    <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
-                                    </header>
-                                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                    Aplicativo para depósitos de reciclagem, ferros-velhos e compra e venda de materiais com cálculo automático e impressão térmica Bluetooth.
-                                    </p>
-                                    <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
-                                    <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.8</summary>
-                                    <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">
-                                        Atualizado em 29 de nov. de 2026 · Oferecido por Elias Machado · Cadastro de materiais e preços, histórico diário e emissão de recibos térmicos na hora.
-                                    </p>
-                                    </details>
-                                </div>
-                                <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
-                                    <a href="https://play.google.com/store/apps/details?id=com.abadom.printnoteapp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
-                                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-                                    <span data-design-text-token="label-lg">Baixar na Google Play</span>
-                                    </a>
-                                    <button type="button" onclick="openProjectModal(&#39;campo&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
-                                    <span data-design-text-token="label-lg">Ver detalhes</span>
-                                    </button>
-                                </footer>
-                                </article>
-
-
-
-
-                            <!-- Project 2 celular ContaEmDia -->
-                    <article data-category="mobile" data-title="ContaEmDia contas a pagar financas vencimentos android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
-                    <div class="flex flex-col gap-gutter-md">
-                        <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
-                        <img src="ContaEmDia_ Sem Juros.png" alt="Interface do ContaEmDia" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
-                        </div>
-                        <header class="flex items-start justify-between gap-gutter-sm">
-                        <div class="flex flex-col gap-gutter-xs">
-                            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ContaEmDia</h3>
-                            <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.2 · 6 MB · Android 7.0+ · Google Play</p>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
-                        </header>
-                        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                        Organizador financeiro simples e rápido para controlar contas, boletos e despesas mensais, com alertas de vencimento para evitar juros e multas.
-                        </p>
-                        <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
-                        <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 1.2</summary>
-                        <div class="font-body text-body-md text-light-on-surface-variant mt-2 flex flex-col gap-1.5" data-design-text-token="body-md">
-                            <p><strong>Atualizado em:</strong> 27 de nov. de 2026 · <strong>Oferecido por:</strong> Elias Machado · <strong>Classificação:</strong> Livre</p>
-                            <p>Resumo mensal (pago, pendente e atrasado), alertas de vencimento, filtros inteligentes (Pix, boleto, cartão, dinheiro e status), relatórios de 3, 6 e 12 meses e exportação em CSV direto no celular, sem vincular conta bancária.</p>
-                        </div>
-                        </details>
-                    </div>
-                    <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
-                        <a href="https://play.google.com/store/apps/details?id=com.contaspagar.app&hl=en-US&ah=B5v8nQjKm4aOeZtXuVBpFcnQZWw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
-                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-                        <span data-design-text-token="label-lg">Baixar na Google Play</span>
-                        </a>
-                        <button type="button" onclick="openProjectModal(&#39;contasAPagar&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
-                            <span data-design-text-token="label-lg">Ver detalhes</span>
-                        </button>
-                    </footer>
-                    </article>
-
-
-            <!-- Project 4
-            <article data-category="automation" data-title="pulsewatch monitor telemetria cli desktop" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <!-- Project 3 celular Mega Sorte -->
+            <article data-category="mobile" data-title="Mega Sorte Loteria palpites gerador numeros aleatorios simulacoes android mobile" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary">
               <div class="flex flex-col gap-gutter-md">
                 <div class="overflow-hidden rounded bg-light-surface-container border border-light-outline-variant">
-                  <img src="IMAGEM DE FUNDO" alt="Interface do PulseWatch Monitor" class="w-full h-48 object-cover" data-stitch-original-src="bc64340d7f8c85ac===../../images/app_cli_monitor.jpg">
+                  <img src="logoMega Sorte.jpeg" alt="Interface do Mega Sorte Loteria" class="w-full h-48 object-cover" data-stitch-original-src="6afa20c36af808b0===../../images/app_mobile_campo.jpg">
                 </div>
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div class="flex flex-col gap-gutter-xs">
-                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">PulseWatch Monitor</h3>
-                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v3.1.0 · 8.4 MB · Win / macOS / Linux</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mega Sorte Loteria</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v18.0.0 · 52 KB · Android 7.0+ · +1.000 downloads</p>
                   </div>
-                  <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Automações</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Mobile</span>
                 </header>
                 <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Painel leve de monitoramento para serviços, filas de automação e webhooks com alertas via Telegram.
+                  Gerador inteligente de números aleatórios para entretenimento, simulações e estudos de probabilidade, com combinações rápidas e funções offline.
                 </p>
                 <details class="rounded bg-light-surface-container-low px-3.5 py-2.5 border border-light-outline-variant">
-                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Notas da versão v3.1.0</summary>
-                  <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">Binário único sem dependências externas e histórico de latência de 7 dias em SQLite.</p>
+                  <summary class="font-label text-label-sm text-light-on-surface cursor-pointer select-none" data-design-text-token="label-sm">Detalhes da versão 18.0.0</summary>
+                  <div class="font-body text-body-md text-light-on-surface-variant mt-2 flex flex-col gap-1.5" data-design-text-token="body-md">
+                    <p><strong>Lançado em:</strong> 5 de mar. de 2026 · <strong>Oferecido por:</strong> ELIAS MACHADO · <strong>Downloads:</strong> Mais de 1.000</p>
+                    <p>Geração automática de combinações e simulações para jogos de números (Mega-Sena, Lotofácil, Quina e Lotomania) e experimentos estatísticos. Não realiza apostas, não vende jogos, não garante prêmios e não possui vínculo com a Caixa Econômica Federal ou loterias oficiais.</p>
+                  </div>
                 </details>
               </div>
               <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
-                <button type="button" onclick="triggerDownload(&#39;PulseWatch Monitor&#39;, &#39;v3.1.0&#39;, &#39;PulseWatch-3.1.0-win64.zip&#39;, &#39;8.4 MB&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <a href="https://play.google.com/store/apps/details?id=com.abadom.cerberonegasorte" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-                  <span data-design-text-token="label-lg">Baixar v3.1.0</span>
-                </button>
-                <button type="button" onclick="openProjectModal(&#39;pulse&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Baixar na Google Play</span>
+                </a>
+                <button type="button" onclick="openProjectModal(&#39;megaSorte&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-low text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
                   <span data-design-text-token="label-lg">Ver detalhes</span>
                 </button>
               </footer>
-            </article> -->
+            </article>
 
           </div>
 
@@ -590,10 +525,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <button id="modal-cancel-btn" type="button" class="px-4 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container">
         <span data-design-text-token="label-lg">Fechar</span>
       </button>
-      <!-- <button id="modal-download-btn" type="button" class="inline-flex items-center gap-gutter-sm px-5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
-        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
-        <span data-design-text-token="label-lg">Baixar instalador</span>
-      </button> -->
     </footer>
   </dialog>
 
@@ -624,15 +555,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     const PROJECT_DATA = {
-    //   sync: {
-    //     title: 'ETA Sync Desktop',
-    //     meta: 'v2.4.1 · 24.6 MB · ETA-Sync-Setup-2.4.1.exe',
-    //     desc: 'Sincronizador automático de planilhas, backups e pastas de rede com agendamento visual, detecção de conflitos e logs locais auditáveis.',
-    //     req: 'Windows 10/11 (64-bit) ou Ubuntu 22.04+ · 120 MB livres em disco · SHA-256 verificado',
-    //     file: 'ETA-Sync-Setup-2.4.1.exe',
-    //     version: 'v2.4.1',
-    //     size: '24.6 MB'
-    //   },
       contasAPagar: {
         title: 'Conta A Pagar',
         meta: 'v1.2 · 6 MB · Android 7.0+ · Google Play',
@@ -642,7 +564,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         version: 'v1.2',
         size: '6 MB'
       },
-    campo: {
+      campo: {
         title: 'PRINT NOTE',
         meta: 'v1.8 · Android 7.0+ · Google Play',
         desc: 'Aplicativo para depósitos de reciclagem, ferros-velhos e compra e venda de materiais com cálculo automático de pesagem e impressão térmica Bluetooth.',
@@ -651,15 +573,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         version: 'v1.8',
         size: 'Google Play'
       },
-    //   pulse: {
-    //     title: 'PulseWatch Monitor',
-    //     meta: 'v3.1.0 · 8.4 MB · PulseWatch-3.1.0-win64.zip',
-    //     desc: 'Painel leve de telemetria para monitorar serviços locais, filas de automação e webhooks com alertas instantâneos via Telegram.',
-    //     req: 'Windows, macOS ou Linux · Binário único · Banco local SQLite incluso',
-    //     file: 'PulseWatch-3.1.0-win64.zip',
-    //     version: 'v3.1.0',
-    //     size: '8.4 MB'
-    //   }
+      megaSorte: {
+        title: 'Mega Sorte Pro - Palpites de Loteria',
+        meta: 'v18.0.0 · 52 KB · Android 7.0+ · +1.000 downloads',
+        desc: 'Gerador inteligente de números aleatórios para entretenimento, simulações numéricas e estudos de probabilidade (Mega-Sena, Lotofácil, Quina e Lotomania), com funcionamento offline em várias funções.',
+        req: 'Android 7.0 ou superior · 52 KB · Lançado em 5 de mar. de 2026 · Oferecido por ELIAS MACHADO · Sem vínculo com Caixa ou loterias oficiais; não realiza apostas nem garante prêmios',
+        file: 'https://play.google.com/store/apps/details?id=com.abadom.cerberonegasorte',
+        version: 'v18.0.0',
+        size: '52 KB'
+      }
     };
 
     const chips = document.querySelectorAll('.filter-chip');
@@ -721,12 +643,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     document.getElementById('modal-close-btn').addEventListener('click', () => projectModal.close());
     document.getElementById('modal-cancel-btn').addEventListener('click', () => projectModal.close());
-    document.getElementById('modal-download-btn').addEventListener('click', () => {
-      if (activeModalProject) {
-        triggerDownload(activeModalProject.title, activeModalProject.version, activeModalProject.file, activeModalProject.size);
-        projectModal.close();
-      }
-    });
+    const modalDownloadBtn = document.getElementById('modal-download-btn');
+    if (modalDownloadBtn) {
+      modalDownloadBtn.addEventListener('click', () => {
+        if (activeModalProject) {
+          triggerDownload(activeModalProject.title, activeModalProject.version, activeModalProject.file, activeModalProject.size);
+          projectModal.close();
+        }
+      });
+    }
 
     const mobileDrawer = document.getElementById('mobile-drawer');
     document.getElementById('mobile-menu-btn').addEventListener('click', () => mobileDrawer.showModal());
